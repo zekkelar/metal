@@ -5,6 +5,11 @@ _diunggah_. Entri terbaru ada di atas.
 
 Angka di belakang nama berkas adalah orang yang mengunggah (user@komputer).
 
+## 09 Dec 2026 · 14:20 · PRODUKSI/ngetest AI.xlsx · GanyuChan@MSI
+Ringkasan: Milling and Leach Feed: +1 baris
++ Milling and Leach Feed baris 153 [02-11-2026 00:00] ditambahkan: H·Milling And Leach Feed M=test
+_Dibandingkan 29310 sel dari 22 sheet._
+
 ## 27 Nov 2026 · 17:42 · PRODUKSI/Production Report June 2026_DYAN New Anjim Sekaliiii.xlsx · ramda@DyanPro73
 Ringkasan: AU CAL LICINGTENK: ~101 sel; ELEP BOLMIL: +9 baris, ~31 sel, -4 baris; ELTE PLOKULESYEN: +2 baris, ~22 sel, -4 baris; Filter Press: ~20 sel; MILING DONTEM AWERS: +2 baris, -1 baris; MILING EN LICPIT: +4 baris, ~27 sel; Reagent Consumption: +8 baris, -1 baris; Rom File Invetory Nov: +26 baris, ~4 sel, -9 baris
 ~ AU CAL LICINGTENK!X44 [35]: 0.646231 → 0.647966
