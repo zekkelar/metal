@@ -5,6 +5,211 @@ _diunggah_. Entri terbaru ada di atas.
 
 Angka di belakang nama berkas adalah orang yang mengunggah (user@komputer).
 
+## 20 Dec 2026 · 13:16 · PRODUKSI/Production Report June 2026_DYAN New Anjim Sekaliiii.xlsx · ramda@DyanPro73
+Ringkasan: AU CAL LICINGTENK: +60 baris, ~3663 sel; ELEP BOLMIL: +229 baris, ~15 sel; ELTE PLOKULESYEN: +90 baris, ~1 sel; EW&ELUTION: +122 baris, ~21 sel; Filter Press: +17 baris, ~206 sel, -1 baris; Filter Press Down Time Hours : ~4 sel; Fuel Consumption: ~1 sel; MILING DONTEM AWERS: +120 baris, ~220 sel; MILING EN LICPIT: ~710 sel, -100 baris; Reagent Consumption: +51 baris, ~124 sel; Rom File Inventory aug-oct: ~8 sel; Rom File Invetory Nov: +125 baris, ~125 sel
+- Sheet "Sheet1" dihapus
+~ AU CAL LICINGTENK!E2 "CIP Batch Process Month ": CIP Batch Process Month To Date → (kosong)
+~ AU CAL LICINGTENK!F2 "CIP Batch Process Month ": (kosong) → CIP Batch Process Month To Date
+~ AU CAL LICINGTENK!E3 "CIP Batch Process Month ": PT BULAWAN DAYA LESTARI → (kosong)
+~ AU CAL LICINGTENK!F3 "CIP Batch Process Month ": (kosong) → PT BULAWAN DAYA LESTARI
+~ AU CAL LICINGTENK!E4 "CIP Batch Process Month ": 31 Agustus - September 2026 → (kosong)
+~ AU CAL LICINGTENK!F4 "CIP Batch Process Month ": (kosong) → 31 Agustus - September 2026
+~ AU CAL LICINGTENK!F6 "CIP Batch Process Month ": full tanki → (kosong)
+~ AU CAL LICINGTENK!G6: (kosong) → full tanki
+~ AU CAL LICINGTENK!H6: start toyong → (kosong)
+~ AU CAL LICINGTENK!I6: (kosong) → start toyong
+~ AU CAL LICINGTENK!K6: /9 → (kosong)
+~ AU CAL LICINGTENK!B7 [Batch Proses/Month]: Batch Process → Batch Proses/Month
+~ AU CAL LICINGTENK!C7 [Batch Proses/Month]: Running Hours → Batch Process
+~ AU CAL LICINGTENK!D7 [Batch Proses/Month]: Estimasi → Running Hours
+~ AU CAL LICINGTENK!E7 "CIP Batch Process Month " [Batch Proses/Month]: Tank CIP → Estimasi
+~ AU CAL LICINGTENK!F7 "CIP Batch Process Month " [Batch Proses/Month]: Date start → Tank CIP
+~ AU CAL LICINGTENK!G7 [Batch Proses/Month]: Time Start → Date start
+~ AU CAL LICINGTENK!H7 [Batch Proses/Month]: Date Finish → Time Start
+~ AU CAL LICINGTENK!I7 [Batch Proses/Month]: Time Finish → Date Finish
+~ AU CAL LICINGTENK!J7 [Batch Proses/Month]: Volume Slurry (m3) → Time Finish
+~ AU CAL LICINGTENK!K7 [Batch Proses/Month]: Carbon (gpl) → Volume Slurry (m3)
+~ AU CAL LICINGTENK!L7 [Batch Proses/Month]: Carbon on tank Leaching Estimate (ton) → Carbon (gpl)
+~ AU CAL LICINGTENK!M7 [Batch Proses/Month]: %solid → Carbon on tank Leaching Estimate (ton)
+~ AU CAL LICINGTENK!N7 [Batch Proses/Month]: Solid (Ton) → %solid
+~ AU CAL LICINGTENK!P7 [Batch Proses/Month]: Sg Slurry → Solid (Ton)
+~ AU CAL LICINGTENK!Q7 [Batch Proses/Month]: Leaching → Sg Slurry
+~ AU CAL LICINGTENK!R7 [Batch Proses/Month]: %solid sisa pada tanki → Leaching
+~ AU CAL LICINGTENK!S7 [Batch Proses/Month]: sg slurry → %solid sisa pada tanki
+~ AU CAL LICINGTENK!T7 [Batch Proses/Month]: Volume slurry → sg slurry
+~ AU CAL LICINGTENK!U7 [Batch Proses/Month]: Solid on Tank, → Volume slurry
+~ AU CAL LICINGTENK!V7 [Batch Proses/Month]: Solution (m3) → Solid on Tank,
+~ AU CAL LICINGTENK!W7 [Batch Proses/Month]: Cumulative → Solution (m3)
+~ AU CAL LICINGTENK!X7 [Batch Proses/Month]: Head Grade LF Ball Mill → Cumulative
+~ AU CAL LICINGTENK!Y7 [Batch Proses/Month]: (kosong) → Head Grade LF Ball Mill
+~ AU CAL LICINGTENK!AA7 [Batch Proses/Month]: Lab AAS Result (gpt) → (kosong)
+~ AU CAL LICINGTENK!AB7 [Batch Proses/Month]: (kosong) → Lab AAS Result (gpt)
+~ AU CAL LICINGTENK!AD7 [Batch Proses/Month]: Au Variance → (kosong)
+~ AU CAL LICINGTENK!AE7 [Batch Proses/Month]: %Different → Au Variance
+~ AU CAL LICINGTENK!AF7 [Batch Proses/Month]: Lab AAS Result Tail → %Different
+~ AU CAL LICINGTENK!AG7 [Batch Proses/Month]: (kosong) → Lab AAS Result Tail
+~ AU CAL LICINGTENK!AL7 [Batch Proses/Month]: Metal Content Head Grade Calculated (gr) → (kosong)
+~ AU CAL LICINGTENK!AM7 [Batch Proses/Month]: (kosong) → Metal Content Head Grade Calculated (gr)
+~ AU CAL LICINGTENK!AO7 [Batch Proses/Month]: Metal Content Calculated Solid Tail (gr) → (kosong)
+~ AU CAL LICINGTENK!AP7 [Batch Proses/Month]: (kosong) → Metal Content Calculated Solid Tail (gr)
+~ AU CAL LICINGTENK!AS7 [Batch Proses/Month]: Batch → (kosong)
+~ AU CAL LICINGTENK!AT7 [Batch Proses/Month]: Estimasi %Recovery Metal → Batch
+~ AU CAL LICINGTENK!AU7 [Batch Proses/Month]: (kosong) → Estimasi %Recovery Metal
+~ AU CAL LICINGTENK!AW7 [Batch Proses/Month]: Leach Tank No → (kosong)
+~ AU CAL LICINGTENK!AX7 [Batch Proses/Month]: (kosong) → Leach Tank No
+~ AU CAL LICINGTENK!AY7 [Batch Proses/Month]: Carbon → (kosong)
+~ AU CAL LICINGTENK!AZ7 [Batch Proses/Month]: Estimasi Lab AAS Loaded Carbon → Carbon
+~ AU CAL LICINGTENK!BA7 [Batch Proses/Month]: (kosong) → Estimasi Lab AAS Loaded Carbon
+~ AU CAL LICINGTENK!BC7 [Batch Proses/Month]: Batch → (kosong)
+~ AU CAL LICINGTENK!BD7 [Batch Proses/Month]: Estimasi Metal Content Recovered → Batch
+~ AU CAL LICINGTENK!BE7 [Batch Proses/Month]: (kosong) → Estimasi Metal Content Recovered
+~ AU CAL LICINGTENK!BG7 [Batch Proses/Month]: Assay Lab Result Iol → (kosong)
+~ AU CAL LICINGTENK!BH7 [Batch Proses/Month]: (kosong) → Assay Lab Result Iol
+~ AU CAL LICINGTENK!BJ7 [Batch Proses/Month]: Au Estimate on Carbon → (kosong)
+~ AU CAL LICINGTENK!BK7 [Batch Proses/Month]: (kosong) → Au Estimate on Carbon
+~ AU CAL LICINGTENK!C8 [milling process]: milling process → (kosong)
+~ AU CAL LICINGTENK!D8 [milling process]: Tph → milling process
+~ AU CAL LICINGTENK!E8 "CIP Batch Process Month " [milling process]: (kosong) → Tph
+~ AU CAL LICINGTENK!O8 [milling process]: pengurangan oleh batch sebelum → (kosong)
+~ AU CAL LICINGTENK!P8 [milling process]: (kosong) → pengurangan oleh batch sebelum
+~ AU CAL LICINGTENK!Q8 [milling process]: Tank → (kosong)
+~ AU CAL LICINGTENK!R8 [milling process]: setelah selesai batch → Tank
+~ AU CAL LICINGTENK!S8 [milling process]: sisa pada tanki → setelah selesai batch
+~ AU CAL LICINGTENK!U8 [milling process]: After Finish → sisa pada tanki
+~ AU CAL LICINGTENK!V8 [milling process]: (kosong) → After Finish
+~ AU CAL LICINGTENK!W8 [milling process]: Tonage → (kosong)
+~ AU CAL LICINGTENK!X8 [milling process]: gpt → Tonage
+~ AU CAL LICINGTENK!Y8 [milling process]: (kosong) → gpt
+~ AU CAL LICINGTENK!AA8 [milling process]: Leach Feed Head Grade Calculated → (kosong)
+~ AU CAL LICINGTENK!AB8 [milling process]: (kosong) → Leach Feed Head Grade Calculated
+~ AU CAL LICINGTENK!AF8 [milling process]: Solid (gpt) → (kosong)
+~ AU CAL LICINGTENK!AG8 [milling process]: (kosong) → Solid (gpt)
+~ AU CAL LICINGTENK!AI8 [milling process]: Solution (gr/m3) → (kosong)
+~ AU CAL LICINGTENK!AJ8 [milling process]: (kosong) → Solution (gr/m3)
+~ AU CAL LICINGTENK!AL8 [milling process]: Solid → (kosong)
+~ AU CAL LICINGTENK!AM8 [milling process]: (kosong) → Solid
+~ AU CAL LICINGTENK!AO8 [milling process]: Solid → (kosong)
+~ AU CAL LICINGTENK!AP8 [milling process]: (kosong) → Solid
+~ AU CAL LICINGTENK!AR8 [milling process]: Solution → (kosong)
+~ AU CAL LICINGTENK!AS8 [milling process]: Process → Solution
+~ AU CAL LICINGTENK!AT8 [milling process]: (kosong) → Process
+~ AU CAL LICINGTENK!AZ8 [milling process]: gpt → (kosong)
+~ AU CAL LICINGTENK!BA8 [milling process]: (kosong) → gpt
+~ AU CAL LICINGTENK!BC8 [milling process]: Process → (kosong)
+~ AU CAL LICINGTENK!BD8 [milling process]: gr → Process
+~ AU CAL LICINGTENK!BE8 [milling process]: (kosong) → gr
+~ AU CAL LICINGTENK!BG8 [milling process]: ppm → (kosong)
+~ AU CAL LICINGTENK!BH8 [milling process]: (kosong) → ppm
+~ AU CAL LICINGTENK!BJ8 [milling process]: gr → (kosong)
+~ AU CAL LICINGTENK!BK8 [milling process]: (kosong) → gr
+~ AU CAL LICINGTENK!C9 [to tank leaching]: to tank leaching → (kosong)
+~ AU CAL LICINGTENK!D9 [to tank leaching]: per batch → to tank leaching
+~ AU CAL LICINGTENK!E9 "CIP Batch Process Month " [to tank leaching]: (kosong) → per batch
+~ AU CAL LICINGTENK!O9 [to tank leaching]: Solid Before-After Batch → (kosong)
+~ AU CAL LICINGTENK!P9 [to tank leaching]: (kosong) → Solid Before-After Batch
+~ AU CAL LICINGTENK!Q9 [to tank leaching]: No → (kosong)
+~ AU CAL LICINGTENK!R9 [to tank leaching]: (kosong) → No
+~ AU CAL LICINGTENK!S9 [to tank leaching]: selesai batch → (kosong)
+~ AU CAL LICINGTENK!U9 [to tank leaching]: Process Batch → selesai batch
+~ AU CAL LICINGTENK!V9 [to tank leaching]: (kosong) → Process Batch
+~ AU CAL LICINGTENK!W9 [to tank leaching]: Production → (kosong)
+~ AU CAL LICINGTENK!X9 [to tank leaching]: Au → Production
+~ AU CAL LICINGTENK!Y9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!Z9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AA9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!AB9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AC9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AD9 [to tank leaching]: (kosong) → Cu
+~ AU CAL LICINGTENK!AF9 [to tank leaching]: Au → (kosong)
+~ AU CAL LICINGTENK!AG9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AH9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AI9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!AJ9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AK9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AL9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!AM9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AN9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AO9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!AP9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AQ9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AR9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!AS9 [to tank leaching]: No → Au
+~ AU CAL LICINGTENK!AT9 [to tank leaching]: Au → No
+~ AU CAL LICINGTENK!AU9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!AV9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!AW9 [to tank leaching]: (kosong) → Cu
+~ AU CAL LICINGTENK!AY9 [to tank leaching]: Usage (Ton) → (kosong)
+~ AU CAL LICINGTENK!AZ9 [to tank leaching]: Au → Usage (Ton)
+~ AU CAL LICINGTENK!BA9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!BB9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!BC9 [to tank leaching]: No → Cu
+~ AU CAL LICINGTENK!BD9 [to tank leaching]: Au → No
+~ AU CAL LICINGTENK!BE9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!BF9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!BG9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!BH9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!BI9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!BJ9 [to tank leaching]: Au → Cu
+~ AU CAL LICINGTENK!BK9 [to tank leaching]: Ag → Au
+~ AU CAL LICINGTENK!BL9 [to tank leaching]: Cu → Ag
+~ AU CAL LICINGTENK!BM9 [to tank leaching]: (kosong) → Cu
+~ AU CAL LICINGTENK!BP9 [to tank leaching]: Varince Cal With Carbon → (kosong)
+~ AU CAL LICINGTENK!BQ9 [to tank leaching]: (kosong) → Varince Cal With Carbon
+~ AU CAL LICINGTENK!C10 [5.16458]: 45.333333 → 1
+~ AU CAL LICINGTENK!D10 [5.16458]: 6.448094 → 45.333333
+~ AU CAL LICINGTENK!E10 "CIP Batch Process Month " [5.16458]: 2 → 6.448094
+~ AU CAL LICINGTENK!F10 "CIP Batch Process Month " [5.16458]: 01-09-2026 00:00 → 2
+~ AU CAL LICINGTENK!G10 [5.16458]: 06:00:00 → 01-09-2026 00:00
+~ AU CAL LICINGTENK!H10 [5.16458]: 03-09-2026 00:00 → 06:00:00
+~ AU CAL LICINGTENK!I10 [5.16458]: 19:00:00 → 03-09-2026 00:00
+~ AU CAL LICINGTENK!J10 [5.16458]: 557 → 19:00:00
+~ AU CAL LICINGTENK!K10 [5.16458]: 1.795332 → 557
+~ AU CAL LICINGTENK!L10 [5.16458]: (kosong) → 1.795332
+~ AU CAL LICINGTENK!M10 [5.16458]: 0.41 → (kosong)
+~ AU CAL LICINGTENK!N10 [5.16458]: 292.3136 → 0.41
+~ AU CAL LICINGTENK!P10 [5.16458]: 1.28 → 292.3136
+~ AU CAL LICINGTENK!Q10 [5.16458]: 2 → 1.28
+~ AU CAL LICINGTENK!R10 [5.16458]: 0.399 → 2
+~ AU CAL LICINGTENK!S10 [5.16458]: 1.265 → 0.399
+~ AU CAL LICINGTENK!T10 [5.16458]: 107.85 → 1.265
+~ AU CAL LICINGTENK!U10 [5.16458]: 54.43567 → 107.85
+~ AU CAL LICINGTENK!V10 [5.16458]: 420.6464 → 54.43567
+~ AU CAL LICINGTENK!W10 [5.16458]: 292.3136 → 420.6464
+~ AU CAL LICINGTENK!X10 [5.16458]: 0.708 → 292.3136
+~ AU CAL LICINGTENK!Y10 [5.16458]: 0.53525 → 0.708
+~ AU CAL LICINGTENK!Z10 [5.16458]: 7.222417 → 0.53525
+~ AU CAL LICINGTENK!AA10 [5.16458]: 0.658974 → 7.222417
+~ AU CAL LICINGTENK!AB10 [5.16458]: 0.566436 → 0.658974
+~ AU CAL LICINGTENK!AC10 [5.16458]: 7.43638 → 0.566436
+~ AU CAL LICINGTENK!AD10 [5.16458]: 0.049026 → 7.43638
+~ AU CAL LICINGTENK!AE10 [5.16458]: 0.017932 → 0.049026
+~ AU CAL LICINGTENK!AF10 [5.16458]: 0.05575 → 0.017932
+~ AU CAL LICINGTENK!AG10 [5.16458]: 0.17 → 0.05575
+~ AU CAL LICINGTENK!AH10 [5.16458]: 6.55 → 0.17
+~ AU CAL LICINGTENK!AI10 [5.16458]: 0.02 → 6.55
+~ AU CAL LICINGTENK!AJ10 [5.16458]: (kosong) → 0.02
+~ AU CAL LICINGTENK!AL10 [5.16458]: 206.958029 → (kosong)
+~ AU CAL LICINGTENK!AM10 [5.16458]: 165.576957 → 206.958029
+~ AU CAL LICINGTENK!AN10 [5.16458]: 2173.754957 → 165.576957
+~ AU CAL LICINGTENK!AO10 [5.16458]: 16.296483 → 2173.754957
+~ AU CAL LICINGTENK!AP10 [5.16458]: 49.693312 → 16.296483
+~ AU CAL LICINGTENK!AQ10 [5.16458]: 1914.65408 → 49.693312
+~ AU CAL LICINGTENK!AR10 [5.16458]: 8.412928 → 1914.65408
+~ AU CAL LICINGTENK!AS10 [5.16458]: 1 → 8.412928
+~ AU CAL LICINGTENK!AT10 [5.16458]: 0.880607 → 1
+~ AU CAL LICINGTENK!AU10 [5.16458]: 0.664884 → 0.880607
+~ AU CAL LICINGTENK!AV10 [5.16458]: 0.113235 → 0.664884
+~ AU CAL LICINGTENK!AW10 [5.16458]: 2 → 0.113235
+~ AU CAL LICINGTENK!AX10 [5.16458]: (kosong) → 2
+~ AU CAL LICINGTENK!AY10 [5.16458]: 1 → (kosong)
+~ AU CAL LICINGTENK!AZ10 [5.16458]: 182.248618 → 1
+~ AU CAL LICINGTENK!BA10 [5.16458]: 115.883645 → 182.248618
+~ AU CAL LICINGTENK!BB10 [5.16458]: 259.100877 → 115.883645
+~ AU CAL LICINGTENK!BC10 [5.16458]: 1 → 259.100877
+~ AU CAL LICINGTENK!BD10 [5.16458]: 182.248618 → 1
+- ...dan 9948 perubahan lain tidak ditampilkan
+_Dibandingkan 40633 sel dari 26 sheet._
+
 ## 09 Dec 2026 · 14:20 · PRODUKSI/ngetest AI.xlsx · GanyuChan@MSI
 Ringkasan: Milling and Leach Feed: +1 baris
 + Milling and Leach Feed baris 153 [02-11-2026 00:00] ditambahkan: H·Milling And Leach Feed M=test
